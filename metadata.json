@@ -1,0 +1,5 @@
+{
+  "name": "MRI Lens",
+  "description": "A simple and convenient tool for MRI image generation.",
+  "requestFramePermissions": []
+}
